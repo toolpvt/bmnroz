@@ -1,5 +1,5 @@
 {
-  "Version": "5.0",
+  "Version": "6.0",
   "Notification": "Thêm Thu Đậu",
   "Update": [
     {
@@ -10,6 +10,11 @@
     {
       "Name": "iditem.txt",
       "Link": "https://raw.githubusercontent.com/toolpvt/bmnroz/main/iditem.txt",
+      "Path": "\\"
+    },
+    {
+      "Name": "TOOL_AUTO_BO_MONG.exe",
+      "Link": "https://raw.githubusercontent.com/toolpvt/bmnroz/main/TOOL_AUTO_BO_MONG.exe",
       "Path": "\\"
     }
   ]
