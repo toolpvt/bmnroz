@@ -1,6 +1,6 @@
 {
-  "Version": "6.0",
-  "Notification": "Thêm Thu Đậu",
+  "Version": "7.0",
+  "Notification": "Thêm Auto Reset Nhiệm vụ 12h trưa và đêm",
   "Update": [
     {
       "Name": "TOOLPVT.exe",
